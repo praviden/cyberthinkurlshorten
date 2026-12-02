@@ -1,0 +1,14 @@
+{"timestamp":"2026-12-02T04:40:27.549987282Z","scenarioId":"01-greenfield","event":"run.started","stage":null,"attempt":0,"details":"Create a new URL shortener from an approved brief"}
+{"timestamp":"2026-12-02T04:40:27.553531998Z","scenarioId":"01-greenfield","event":"entry_gate.passed","stage":null,"attempt":0,"details":"Scenario has sufficient approved inputs."}
+{"timestamp":"2026-12-02T04:40:27.553807282Z","scenarioId":"01-greenfield","event":"stage.started","stage":"requirements","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.554449761Z","scenarioId":"01-greenfield","event":"stage.completed","stage":"requirements","attempt":1,"details":"Functional scope, API contract, expiry behavior, and privacy expectations captured."}
+{"timestamp":"2026-12-02T04:40:27.554868843Z","scenarioId":"01-greenfield","event":"stage.started","stage":"architecture","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.555089535Z","scenarioId":"01-greenfield","event":"stage.completed","stage":"architecture","attempt":1,"details":"Spring Boot REST service, relational persistence, short-code cache, and isolated orchestration module."}
+{"timestamp":"2026-12-02T04:40:27.555268259Z","scenarioId":"01-greenfield","event":"stage.started","stage":"code","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.555699814Z","scenarioId":"01-greenfield","event":"stage.completed","stage":"code","attempt":1,"details":"Service changes prepared with input validation, idempotency, rate limiting, and analytics."}
+{"timestamp":"2026-12-02T04:40:27.557725546Z","scenarioId":"01-greenfield","event":"stage.started","stage":"test","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.557873201Z","scenarioId":"01-greenfield","event":"stage.completed","stage":"test","attempt":1,"details":"Unit and integration checks pass for the scenario."}
+{"timestamp":"2026-12-02T04:40:27.557993616Z","scenarioId":"01-greenfield","event":"stage.started","stage":"docs","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.558127185Z","scenarioId":"01-greenfield","event":"stage.completed","stage":"docs","attempt":1,"details":"Setup, API usage, architecture, trade-offs, and scenario notes documented."}
+{"timestamp":"2026-12-02T04:40:27.558558089Z","scenarioId":"01-greenfield","event":"exit_gate.passed","stage":null,"attempt":0,"details":"All required workflow stages completed."}
+{"timestamp":"2026-12-02T04:40:27.559199657Z","scenarioId":"01-greenfield","event":"run.finished","stage":null,"attempt":0,"details":"COMPLETED"}

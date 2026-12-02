@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: url-shortener-service
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:h2:mem:shortener;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE}
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: false
+
+shortener:
+  base-url: ${SHORTENER_BASE_URL:http://localhost:8080}
+  rate-limit-requests: ${SHORTENER_RATE_LIMIT_REQUESTS:60}

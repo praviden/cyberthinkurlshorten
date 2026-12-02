@@ -1,0 +1,16 @@
+{"timestamp":"2026-12-02T04:40:27.569235860Z","scenarioId":"02-brownfield","event":"run.started","stage":null,"attempt":0,"details":"Extend the existing service and recover from a failing test gate"}
+{"timestamp":"2026-12-02T04:40:27.569861327Z","scenarioId":"02-brownfield","event":"entry_gate.passed","stage":null,"attempt":0,"details":"Scenario has sufficient approved inputs."}
+{"timestamp":"2026-12-02T04:40:27.570204759Z","scenarioId":"02-brownfield","event":"stage.started","stage":"requirements","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.570307761Z","scenarioId":"02-brownfield","event":"stage.completed","stage":"requirements","attempt":1,"details":"Functional scope, API contract, expiry behavior, and privacy expectations captured."}
+{"timestamp":"2026-12-02T04:40:27.570401556Z","scenarioId":"02-brownfield","event":"stage.started","stage":"architecture","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.570495952Z","scenarioId":"02-brownfield","event":"stage.completed","stage":"architecture","attempt":1,"details":"Spring Boot REST service, relational persistence, short-code cache, and isolated orchestration module."}
+{"timestamp":"2026-12-02T04:40:27.570615686Z","scenarioId":"02-brownfield","event":"stage.started","stage":"code","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.570715462Z","scenarioId":"02-brownfield","event":"stage.completed","stage":"code","attempt":1,"details":"Service changes prepared with input validation, idempotency, rate limiting, and analytics."}
+{"timestamp":"2026-12-02T04:40:27.570802684Z","scenarioId":"02-brownfield","event":"stage.started","stage":"test","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.570905536Z","scenarioId":"02-brownfield","event":"stage.failed","stage":"test","attempt":1,"details":"Regression test exposed a compatibility issue; replan required."}
+{"timestamp":"2026-12-02T04:40:27.571002117Z","scenarioId":"02-brownfield","event":"plan.revised","stage":"test","attempt":1,"details":"Retrying after failed stage result."}
+{"timestamp":"2026-12-02T04:40:27.571080563Z","scenarioId":"02-brownfield","event":"stage.completed","stage":"test","attempt":2,"details":"Unit and integration checks pass for the scenario."}
+{"timestamp":"2026-12-02T04:40:27.571159891Z","scenarioId":"02-brownfield","event":"stage.started","stage":"docs","attempt":1,"details":"Dependencies satisfied."}
+{"timestamp":"2026-12-02T04:40:27.571245110Z","scenarioId":"02-brownfield","event":"stage.completed","stage":"docs","attempt":1,"details":"Setup, API usage, architecture, trade-offs, and scenario notes documented."}
+{"timestamp":"2026-12-02T04:40:27.571346129Z","scenarioId":"02-brownfield","event":"exit_gate.passed","stage":null,"attempt":0,"details":"All required workflow stages completed."}
+{"timestamp":"2026-12-02T04:40:27.571423383Z","scenarioId":"02-brownfield","event":"run.finished","stage":null,"attempt":0,"details":"COMPLETED"}
